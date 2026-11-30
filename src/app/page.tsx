@@ -126,6 +126,11 @@ export default function Home() {
               <Eyebrow>Realtor Services</Eyebrow>
               <h2 id="services" className="mt-4 font-display text-4xl font-semibold text-ink">Focused on One Community: Mesquite Estates</h2>
               <div className="mt-8"><AgentCard /></div>
+              <p className="mt-6">
+                <Link href="/sell-your-mesquite-home" className="font-semibold text-clay underline underline-offset-4">
+                  What&apos;s my Mesquite home worth? →
+                </Link>
+              </p>
             </div>
             <div className="space-y-8 lg:col-span-2 lg:grid lg:grid-cols-2 lg:gap-8 lg:space-y-0">
               {[
