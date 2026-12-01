@@ -3,7 +3,6 @@ import { siteConfig } from '@/config/siteConfig'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url
-  const currentDate = new Date().toISOString()
 
   // Static pages
   const staticPages = [
@@ -52,7 +51,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     
     return {
       url: `${baseUrl}${route}`,
-      lastModified: currentDate,
       changeFrequency: route === '' ? 'daily' : 'weekly',
       priority,
     };
