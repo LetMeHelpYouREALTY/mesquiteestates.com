@@ -288,7 +288,7 @@ export const HOME_FAQS = [
       "Mesquite Estates sits on the north side of Mesquite, north of I-15 in ZIP 89027, on higher ground with mountain and valley views. Mesquite is about 80 miles northeast of Las Vegas on Interstate 15.",
   },
   {
-    question: "What do luxury homes in Mesquite Estates sell for?",
+    question: "What do $700,000-plus homes in Mesquite Estates sell for?",
     answer:
       "From January 2024 to early October 2026, Mesquite Estates recorded 36 sales at $700,000 or more, at a median of $920,000. Sixteen of those sold for $1 million or more.",
   },
