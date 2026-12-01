@@ -43,7 +43,7 @@ export default function MesquiteHomesForSale() {
             When searching for Mesquite homes for sale, you&apos;ll discover a diverse selection of properties that cater to 
             various lifestyles and budgets. Dr. Jan Duffy, your experienced Mesquite realtor, 
             specializes in helping clients find their ideal home in this beautiful desert community. The Mesquite real estate 
-            market offers everything from starter homes to luxury estates, ensuring there&apos;s a perfect property for every buyer.
+            market offers everything from starter homes to $700K+ view estates across Mesquite and Mesquite Estates.
           </p>
           <p className="text-base text-gray-700 mb-4">
             Mesquite homes for sale represent exceptional value in the Nevada real estate market. With prices ranging from 

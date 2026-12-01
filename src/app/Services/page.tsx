@@ -54,7 +54,7 @@ export default function Services() {
         <p className="text-base text-gray-700 mb-6">
           Our comprehensive real estate services in Mesquite are designed to meet the diverse needs of home buyers, sellers, 
           and investors. Dr. Jan Duffy&apos;s expertise as a Mesquite realtor ensures that clients receive professional services 
-          tailored to the unique characteristics of the Mesquite real estate market. From golf homes and luxury properties to 
+          tailored to the unique characteristics of the Mesquite real estate market. From golf homes and higher-priced view properties to 
           custom lots and move-in-ready homes, our realtor services encompass all aspects of Mesquite real estate transactions.
         </p>
         <p className="text-base text-gray-700 mb-6">
@@ -107,7 +107,7 @@ export default function Services() {
           },
           {
             title: "Home Sales",
-            description: "Browse Mesquite homes, which sold for a $440K median over the past year. From smaller homes to luxury estates, find the perfect property for your lifestyle.",
+            description: "Browse Mesquite homes, which sold for a $440K median over the past year. From smaller homes to $700K+ estates, browse listings that match your budget and commute.",
             link: "/Property/Property_type"
           },
           {
@@ -158,7 +158,7 @@ export default function Services() {
         </p>
         <p className="text-base text-gray-700 mb-16 max-w-3xl mx-auto">
           As an experienced Mesquite realtor, Dr. Jan Duffy understands the unique characteristics of the Mesquite real estate 
-          market, including golf homes, custom lots, and luxury properties. Her professional realtor services provide clients with 
+          market, including golf homes, custom lots, and higher-priced view properties. Her professional realtor services provide clients with 
           comprehensive support that makes finding and purchasing Mesquite homes efficient and enjoyable. Our commitment to 
           excellence ensures that every client receives personalized attention and expert guidance throughout their real estate journey.
         </p>

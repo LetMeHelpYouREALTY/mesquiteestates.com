@@ -6,10 +6,10 @@ import { LuxeHero, FaqBlock, CtaBand, Eyebrow, SourceNote, Breadcrumbs, StatBand
 import { IMAGES, type Stat } from "@/data/mesquiteEstates";
 
 export const metadata: Metadata = {
-  ...ogFor("Mesquite Estates Market Report | November 2026", "Mesquite Estates and Mesquite, NV home prices: Sept 2026 medians, luxury-tier sales, inventory and days on market, with dated sources.", "/mesquite-estates/market-report", IMAGES.townAerial),
+  ...ogFor("Mesquite Estates Market Report | November 2026", "Mesquite Estates and Mesquite, NV home prices: Sept 2026 medians, $700K+ sales, inventory and days on market, with dated sources.", "/mesquite-estates/market-report", IMAGES.townAerial),
   title: { absolute: "Mesquite Estates Market Report | November 2026" },
   description:
-    "Mesquite Estates and Mesquite, NV home prices: Sept 2026 medians, luxury-tier sales, inventory and days on market, with dated sources.",
+    "Mesquite Estates and Mesquite, NV home prices: Sept 2026 medians, $700K+ sales, inventory and days on market, with dated sources.",
 };
 
 const ESTATES: Stat[] = [
@@ -23,7 +23,7 @@ const CITY: { h3: string; value: string; body: string }[] = [
   { h3: "Single-Family Median, Last 12 Months", value: "$440,000", body: "532 detached homes sold, down about 3% from $454,000 the year before. Median $256 per sq ft." },
   { h3: "Homes for Sale, September 2026", value: "324", body: "Up from 173 a year earlier — about 6 months of supply at the current pace, versus about 3." },
   { h3: "Sale-to-List Ratio", value: "≈ 98%", body: "Homes that sold closed near their final list price. Single-family homes took a median 88 days to go under contract." },
-  { h3: "Luxury Share", value: "8%", body: "59 of 737 Mesquite residential sales closed at $700K+ in the 12 months to early October 2026; 21 closed at $1M+." },
+  { h3: "$700K+ Share", value: "8%", body: "59 of 737 Mesquite residential sales closed at $700K+ in the 12 months to early October 2026; 21 closed at $1M+." },
 ];
 
 export default function MarketReport() {

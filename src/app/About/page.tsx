@@ -40,7 +40,7 @@ export default function About() {
                 Mesquite Estates represents the vision of bringing exceptional living experiences to the beautiful 
                 Virgin River Valley. Under the leadership of Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas, we specialize 
                 in helping clients discover their perfect home in Mesquite, Nevada. Our expertise in Mesquite real estate 
-                encompasses everything from golf homes and luxury properties to custom lots and move-in-ready homes, ensuring 
+                encompasses everything from golf homes and higher-priced view properties to custom lots and move-in-ready homes, ensuring 
                 that every client finds the ideal property that matches their lifestyle and budget.
               </p>
               <p className="text-base text-gray-700 mb-4">

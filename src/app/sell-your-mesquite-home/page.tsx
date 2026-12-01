@@ -150,7 +150,8 @@ export default function SellYourMesquiteHome() {
             rel="noopener noreferrer"
             className="inline-block bg-white hover:bg-gray-100 text-indigo-900 font-semibold px-8 py-3 rounded-lg transition duration-300"
           >
-            Book a Consultation
+            Book a Listing Consultation
+            <span className="sr-only"> (opens Calendly in a new tab)</span>
           </a>
         </section>
       </div>

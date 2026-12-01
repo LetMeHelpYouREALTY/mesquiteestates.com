@@ -44,7 +44,7 @@ export default function BuyingHomeMesquite() {
             natural beauty, recreational amenities, and affordable real estate in a desirable location. As your dedicated 
             Mesquite realtor, Dr. Jan Duffy helps clients understand why purchasing a home in Mesquite represents an excellent 
             investment in both lifestyle and property value. The Mesquite real estate market provides diverse options for home 
-            buyers, from starter homes to luxury properties, all within a welcoming community atmosphere.
+            buyers, from starter homes to higher-priced view properties across Mesquite&apos;s neighborhoods.
           </p>
           <p className="text-base text-gray-700 mb-4">
             When considering buying a home in Mesquite, you&apos;ll discover that this desert community offers more than just 
@@ -151,7 +151,7 @@ export default function BuyingHomeMesquite() {
           <p className="text-base text-gray-700 mb-4">
             Many buyers purchasing a home in Mesquite specifically seek golf course properties that offer convenient access to 
             championship golf and stunning course views. These golf homes in Mesquite represent premium options in the real estate 
-            market, providing both recreational opportunities and luxury living. Dr. Jan Duffy specializes in helping clients 
+            market, providing both recreational opportunities and golf-course living. Dr. Jan Duffy specializes in helping clients 
             find golf course homes when buying a home in Mesquite, ensuring they access the best available properties in this 
             specialized market segment.
           </p>

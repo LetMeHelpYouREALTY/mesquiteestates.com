@@ -16,7 +16,7 @@ export default function GolfHomesMesquite() {
         {/* H1 - Only One */}
         <section className="text-center mb-16">
           <h1 className="text-4xl sm:text-5xl font-bold text-indigo-900 mb-4">
-            Golf Homes in Mesquite, Nevada | Luxury Living on Premier Golf Courses
+            Golf Homes in Mesquite, Nevada | Homes Near Championship Courses
           </h1>
           <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto mb-6">
             Discover exceptional golf homes in Mesquite, Nevada with Dr. Jan Duffy, your trusted Mesquite realtor. 
@@ -49,7 +49,7 @@ export default function GolfHomesMesquite() {
             When searching for golf homes in Mesquite, you&apos;ll find homes at many price points, from Sun City Mesquite to Falcon Ridge, where $700K+ golf-area sales had a $1.1M median since 2024, each offering 
             unique advantages. These golf homes are strategically positioned to provide stunning views of meticulously maintained 
             fairways, desert landscapes, and the majestic flat-top red mesas that define the Mesquite skyline. Dr. Jan Duffy&apos;s 
-            expertise as a Mesquite real estate professional ensures you find homes that combine luxury living with exceptional 
+            expertise as a Mesquite real estate professional ensures you find homes that combine golf-course access with exceptional 
             golf course access.
           </p>
           
@@ -67,7 +67,7 @@ export default function GolfHomesMesquite() {
             <p className="text-base text-gray-700">
               Dr. Jan Duffy, a trusted Mesquite realtor licensed since 2008 · 35 years in Las Vegas, understands the unique appeal of golf homes 
               in this region. Whether you&apos;re looking for a building lot to build your dream golf home or an existing 
-              luxury residence, her expertise in Mesquite real estate ensures you find properties that meet your specific needs 
+              golf-course residence, her expertise in Mesquite real estate ensures you find properties that meet your specific needs 
               and preferences.
             </p>
           </div>
@@ -157,7 +157,7 @@ export default function GolfHomesMesquite() {
             <div className="relative w-full h-64 sm:h-80 lg:order-1">
               <Image
                 src="https://pub-96456b28eb81442f9bbd3d212e9b7115.r2.dev/raw/bella-horizon-gated-home-fairway-view.jpg"
-                alt="Luxury golf homes in Mesquite, Nevada"
+                alt="Golf-course homes in Mesquite, Nevada"
                 fill
                 className="rounded-lg shadow-lg object-cover"
               />
@@ -206,7 +206,7 @@ export default function GolfHomesMesquite() {
             </h2>
           </div>
           <p className="text-base text-gray-700 mb-4">
-            Dr. Jan Duffy is your trusted Mesquite realtor specializing in golf homes and luxury real estate in this premier 
+            Dr. Jan Duffy is your trusted Mesquite realtor specializing in golf homes and view properties in this 
             golf destination. With extensive knowledge of Mesquite real estate, golf course communities, and the unique features 
             that make golf homes desirable, she provides expert guidance throughout your home search process.
           </p>

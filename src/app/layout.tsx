@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { siteConfig } from "@/config/siteConfig";
 import AccessibilityWidget from "@/components/common/AccessibilityWidget";
@@ -139,6 +141,8 @@ export default function RootLayout({
         <AccessibilityWidget />
         <script src="https://em.realscout.com/widgets/realscout-web-components.umd.js" type="module" async></script>
         <RealtorAnalytics siteName="mesquiteestates.com" />
+        <Analytics />
+        <SpeedInsights />
         <Script
           id="fub-widget-tracker"
           strategy="afterInteractive"

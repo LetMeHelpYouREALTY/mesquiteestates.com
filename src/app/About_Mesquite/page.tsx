@@ -112,7 +112,7 @@ export default function AboutMesquite() {
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
               The concentration of championship golf courses in Mesquite creates opportunities for golf homes that offer 
               convenient access to world-class golfing. Dr. Jan Duffy specializes in helping clients find golf homes in 
-              Mesquite that combine luxury living with exceptional golf course access. Whether you&apos;re seeking a home on a 
+              Mesquite that combine golf-course living with direct course access. Whether you&apos;re seeking a home on a 
               golf course or near multiple courses, Mesquite real estate offers diverse options for golf enthusiasts.
             </p>
           </div>

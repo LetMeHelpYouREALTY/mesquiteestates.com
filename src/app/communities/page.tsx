@@ -19,7 +19,7 @@ const communities = [
   {
     name: "Falcon Ridge",
     slug: "falcon-ridge",
-    description: "Beautiful golf course community offering luxury homes with stunning views and direct access to championship golf.",
+    description: "Beautiful golf course community offering golf-course homes with mountain views and direct access to championship golf.",
     image: "https://pub-96456b28eb81442f9bbd3d212e9b7115.r2.dev/raw/golf-course-home-backyard.jpg",
     featured: false,
     amenities: ["Golf Course Access", "Mountain Views", "Resort Amenities"],

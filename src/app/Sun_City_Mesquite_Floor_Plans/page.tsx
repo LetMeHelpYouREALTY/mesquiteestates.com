@@ -169,7 +169,7 @@ export default function SunCityMesquiteFloorPlans() {
             <h2 className="text-3xl sm:text-4xl font-semibold text-indigo-900 mb-4">Encore Series</h2>
             <p className="text-xl font-semibold text-indigo-600 mb-4">From $491,990</p>
             <p className="text-base text-gray-700 mb-4">
-              Premium homes with luxury features, spacious layouts, and upscale finishes for discerning buyers.
+              Larger homes with upgraded finishes, spacious layouts, and open floor plans.
             </p>
           </div>
           
