@@ -2,7 +2,8 @@ import { CONTACT } from "@/data/mesquiteEstates";
 
 /** Calendly booking block. Replaces the old contact and newsletter forms site-wide. */
 export default function CalendlyBooking({ title = "Book a Time With Dr. Jan Duffy" }: { title?: string }) {
-  const src = `${CONTACT.calendly}?embed_domain=www.mesquiteestates.com&embed_type=Inline&hide_gdpr_banner=1`;
+  const join = CONTACT.calendly.includes("?") ? "&" : "?";
+  const src = `${CONTACT.calendly}${join}embed_domain=www.mesquiteestates.com&embed_type=Inline&hide_gdpr_banner=1`;
   return (
     <section className="bg-sand" aria-labelledby="book-a-time">
       <div className="mx-auto max-w-5xl px-4 py-16 sm:px-8">
@@ -25,6 +26,7 @@ export default function CalendlyBooking({ title = "Book a Time With Dr. Jan Duff
           Calendar not loading?{" "}
           <a href={CONTACT.calendly} target="_blank" rel="noopener noreferrer" className="font-semibold text-clay underline">
             Open the booking page
+            <span className="sr-only"> (opens Calendly in a new tab)</span>
           </a>{" "}
           or call/text <a href={CONTACT.phoneHref} className="font-semibold text-clay underline">{CONTACT.phone}</a>.
         </p>

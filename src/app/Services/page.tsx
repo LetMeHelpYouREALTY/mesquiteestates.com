@@ -220,7 +220,7 @@ export default function Services() {
             📞 Call/Text 702-718-2228
           </a>
           <a
-              href="https://calendly.com/drjanduffy"
+              href="https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=mesquiteestates.com&utm_medium=website&utm_content=page-cta"
               target="_blank"
               rel="noopener noreferrer"
             className="inline-block bg-white hover:bg-gray-100 text-indigo-900 font-semibold text-xl px-8 py-3 rounded-lg transition duration-300 text-center"

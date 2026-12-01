@@ -318,7 +318,8 @@ export const CONTACT = {
   phone: "702-718-2228",
   phoneHref: "tel:+17027182228",
   smsHref: "sms:+17027182228",
-  calendly: "https://calendly.com/drjanduffy",
+  calendly:
+    "https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=mesquiteestates.com&utm_medium=website&utm_content=site-cta",
   email: "DrDuffy@MesquiteEstates.com",
   license: "S.0197614.LLC",
   brokerage: "Berkshire Hathaway HomeServices Nevada Properties",

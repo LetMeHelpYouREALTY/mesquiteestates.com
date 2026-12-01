@@ -271,7 +271,7 @@ export default function SunCityMesquiteAmenities() {
               Back to Sun City Mesquite
             </Link>
             <a
-              href="https://calendly.com/drjanduffy"
+              href="https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=mesquiteestates.com&utm_medium=website&utm_content=page-cta"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-indigo-700 text-white px-8 py-3 rounded-lg font-semibold hover:bg-indigo-600 transition duration-300"
