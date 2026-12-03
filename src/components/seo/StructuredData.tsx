@@ -24,7 +24,7 @@ export default function StructuredData() {
     email: 'DrDuffy@MesquiteEstates.com',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '1155 W Pioneer Blvd Suite 104-D',
+      streetAddress: '1155 W Pioneer Blvd, Suite 104-D',
       addressLocality: 'Mesquite',
       addressRegion: 'NV',
       postalCode: '89027',
@@ -50,6 +50,7 @@ export default function StructuredData() {
       'View homes north of I-15 in Mesquite',
     ],
     priceRange: '$165,000-$1,500,000',
+    parentOrganization: { '@id': 'https://www.drjanduffy.com/#organization' },
     memberOf: { '@type': 'Organization', name: 'Berkshire Hathaway HomeServices Nevada Properties' },
     hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: 'license', name: 'Nevada Real Estate License S.0197614.LLC' },
   };

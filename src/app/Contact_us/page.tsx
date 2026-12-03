@@ -26,7 +26,7 @@ export default function Contact() {
             📞 Call/Text: 702-718-2228
           </a>
         </section>
-        <OfficeListings />
+        <OfficeListings mesquiteOnly />
 
         <section className="mb-16 grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="flex flex-col items-center text-center">
